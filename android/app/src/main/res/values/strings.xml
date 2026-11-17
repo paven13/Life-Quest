@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">LifeQuest</string>
+    <string name="character_title">Commander</string>
+    <string name="rank_label">Disciplined Hunter • Lvl 4</string>
+    <string name="start_focus">START FOCUS</string>
+    <string name="app_subtitle">Android Companion &amp; Focus Defense</string>
+</resources>
